@@ -247,10 +247,10 @@ export default function Footer() {
                 <ContactIcon type="mail" />
                 <div className="min-w-0">
                   <p className="break-words text-[16px] font-medium sm:text-[17px]">
-                    devyuth1@gmail.com
+                    contact@devyuth.in
                   </p>
                   <p className="mt-1 text-sm leading-6 text-white/60">
-                    Use this gmail, our business email <span className="text-red-500 underline" >(contact@devyuth.in)</span> server is down. 
+                    {/* Use this gmail, our business email <span className="text-red-500 underline" >(contact@devyuth.in)</span> server is down.  */}
                   </p>
                 </div>
               </a>

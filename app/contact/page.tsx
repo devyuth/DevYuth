@@ -10,7 +10,7 @@ import {
 import { FaWhatsapp } from "react-icons/fa";
 
 const PHONE = "917003996182";
-const EMAIL = "devyuth1@gmail.com";
+const EMAIL = "contact@devyuth.in";
 const WHATSAPP = `https://wa.me/${PHONE}`;
 
 export const metadata: Metadata = {
